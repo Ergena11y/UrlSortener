@@ -16,7 +16,7 @@ REST API сервис для сокращения ссылок, построен
 ### 1. Клонировать репозиторий 
  откройте командную строку и введите :
  ```
-  git clone <https://github.com/Ergena11y/UrlShortener.git>
+(https://github.com/Ergena11y/RESTAPI_UrlShortener.git)
   cd url-shortener
  ```
 ### 2. Установить зависимости 
